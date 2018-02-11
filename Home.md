@@ -2,7 +2,7 @@
 
 Seed store is based on single chip computer. All sensitive information is stored in the internal eeprom that is not accessible by external tools. The external eeprom is used to save the public word list according to BIP 39.
 
-![https://github.com/joetinker/seedstore/blob/master/Documents/read_protected_arrea.png](Protected arrea)
+[[https://github.com/joetinker/seedstore/blob/master/Documents/read_protected_arrea.png|alt=Protected arrea]]
 
 ## [Main menu](https://github.com/joetinker/seedstore/blob/master/Documents/menu_main.pdf)
 
