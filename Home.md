@@ -8,4 +8,6 @@ Seed store is based on single chip computer. All sensitive information is stored
 
 ## [Viewing secret words](https://github.com/joetinker/seedstore/blob/master/Documents/menu_seed_view.pdf)
 
+## [Backup secret words](https://github.com/joetinker/seedstore/blob/master/Documents/menu_save_seed.pdf)
+
 [[https://github.com/joetinker/seedstore/blob/master/Documents/seedstore_foto_sm.png|alt=Photo]]
